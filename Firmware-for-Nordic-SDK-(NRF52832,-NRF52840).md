@@ -17,14 +17,14 @@ When you first launch Segger Embedded Studio a ‘No Commercial-use license dete
 
 ## Download version 15.2.0 of the Nordic NRF SDK
 [Download](https://www.nordicsemi.com/Software-and-tools/Software/nRF5-SDK/Download) version 15.2.0 of the Nordic SDK.
-Open the downloaded Zip file and copy the contained zip file to a local folder. Open that ZIP file and copy its contents into a known location on your drive, such as C:\NordicSDK15.2.0.
+Open the downloaded Zip file and copy the contained zip file to a local folder. Open that ZIP file and copy its contents into a known location on your drive, such as _C:\NordicSDK15.2.0_.
 
 ## Set a Segger Embedded Studio Global Macro to reference your Nordic SDK location.
 •	Open the Tools..Options dialog window
 •	Under the Build section, double click on Global Macros value field and enter SDK= followed by the full path such as SDK=C:\NordicSDK15.2.0
 
 ## Clone the ExpressivePixels Repo to a location on your computer
-Open the Expressive Pixels Nordic SDK project by going to File..Open Solution, and opening the EMPROJECT under C:\Github\ExpressivePixels\Firmware\Device_Nordic52840DK_SeggerEmbeddedStudio\pca10056\s140\ses
+Open the Expressive Pixels Nordic SDK project by going to File..Open Solution, and opening the EMPROJECT under _C:\Github\ExpressivePixels\Firmware\Device_Nordic52840DK_SeggerEmbeddedStudio\pca10056\s140\ses_
 
 ## Build
 Build the project by selecting Build..Build ExpressivePixels_pca10056_s140
