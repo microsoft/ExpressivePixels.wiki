@@ -27,3 +27,5 @@ Open the Expressive Pixels Nordic SDK project by going to File..Open Solution, a
 ## Build
 Build the project by selecting Build..Build ExpressivePixels_pca10056_s140
   
+## Deploy
+coming soon...
