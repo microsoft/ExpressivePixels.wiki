@@ -1,0 +1,1 @@
+Firmware philosophy details go here
