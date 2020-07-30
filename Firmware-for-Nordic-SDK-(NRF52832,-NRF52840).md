@@ -1,1 +1,29 @@
-Nordic SDK details
+The Expressive Pixels firmware that will run on a Nordic NRF52 based microprocessor offers a full connectivity and animation experience based on the power and connectivity capabilities of the processor.
+
+The project structure is as follows:
+
+* ExpressivePixelsCore - The main Expressive Pixels application
+* Platform_NordicSDK - The hardware abstraction layer for the Nordic SDK (based on version 15.2.0)
+* LittleFS - File system for devices with storage capability
+* Segger - To leverage advanced firmware tracing abilities
+
+
+## Download latest Segger Embedded Studio for ARM
+https://www.segger.com/downloads/embedded-studio#ESforARM
+Install using default settings
+When you first launch Segger Embedded Studio a ‘No Commercial-use license detected’ message will be displayed. As you will be compiling for a Nordic Semiconductor Device simply click the ‘Activate Your Free License’ link. Enter your details in the License Activation prompt, click the ‘Request License’ button, followed by clicking on the ‘Enter Activation Key’ button. You will receive the key in your email, simply copy paste it into the ‘Activate Key’ field and click ‘Install License’.
+
+## Download version 15.2.0 of the Nordic NRF SDK
+https://www.nordicsemi.com/Software-and-tools/Software/nRF5-SDK/Download
+Open the downloaded Zip file and copy the contained zip file to a local folder. Open that ZIP file and copy its contents into a known location on your drive, such as C:\NordicSDK15.2.0.
+
+## Set a Segger Embedded Studio Global Macro to reference your Nordic SDK location.
+•	Open the Tools..Options dialog window
+•	Under the Build section, double click on Global Macros value field and enter SDK= followed by the full path such as SDK=C:\NordicSDK15.2.0
+
+## Clone the ExpressivePixels Repo to a location on your computer
+Open the Expressive Pixels Nordic SDK project by going to File..Open Solution, and opening the EMPROJECT under C:\Github\ExpressivePixels\Firmware\Device_Nordic52840DK_SeggerEmbeddedStudio\pca10056\s140\ses
+
+## Build
+Build the project by selecting Build..Build ExpressivePixels_pca10056_s140
+  
