@@ -24,7 +24,7 @@ Open the downloaded Zip file and copy the contained zip file to a local folder. 
 •	Under the Build section, double click on Global Macros value field and enter **SDK=** followed by the full path such as **SDK=_C:\NordicSDK15.2.0_**
 
 ## Clone the ExpressivePixels Repo to a location on your computer
-Open the Expressive Pixels Nordic SDK project by going to File..Open Solution, and opening the EMPROJECT under _C:\Github\ExpressivePixels\Firmware\Device_Nordic52840DK_SeggerEmbeddedStudio\pca10056\s140\ses_
+Open the Expressive Pixels Nordic SDK project by going to File..Open Solution, and opening the EMPROJECT under _<ExpressivePixels GitHub Clone>\Firmware\Device_Nordic52840DK_SeggerEmbeddedStudio\pca10056\s140\ses_
 
 ## Build
 Build the project by selecting Build..Build ExpressivePixels_pca10056_s140
