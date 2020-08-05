@@ -17,7 +17,7 @@ When you first launch Segger Embedded Studio a ‘No Commercial-use license dete
 
 ## Download version 15.2.0 of the Nordic NRF SDK
 [Download](https://www.nordicsemi.com/Software-and-tools/Software/nRF5-SDK/Download) version 15.2.0 of the Nordic SDK.
-Open the downloaded Zip file and copy the contained zip file to a local folder. Open that ZIP file and copy its contents into a known location on your drive, such as _C:\NordicSDK15.2.0_.
+Open the downloaded Zip file (DeviceDownload.Zip) and copy the contained zip file (nRF5SDK15209412b96.Zip) to a local folder. Open that ZIP file and copy its contents of the "nRF5SDK15209412b96" folder into a known location on your drive, such as _C:\NordicSDK15.2.0_.
 
 ## Set a Segger Embedded Studio Global Macro to reference your Nordic SDK location.
 •	Open the Tools..Options dialog window
