@@ -12,7 +12,7 @@ The project structure is as follows:
 
 ## Download latest Segger Embedded Studio for ARM
 [Download](https://www.segger.com/downloads/embedded-studio#ESforARM) the latest version of Segger Embedded Studio 
-Install using default settings
+Install using default settings.
 When you first launch Segger Embedded Studio a ‘No Commercial-use license detected’ message will be displayed. As you will be compiling for a Nordic Semiconductor Device simply click the ‘Activate Your Free License’ link. Enter your details in the License Activation prompt, click the ‘Request License’ button, followed by clicking on the ‘Enter Activation Key’ button. You will receive the key in your email, simply copy paste it into the ‘Activate Key’ field and click ‘Install License’.
 
 ## Download version 15.2.0 of the Nordic NRF SDK
