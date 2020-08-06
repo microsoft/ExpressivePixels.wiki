@@ -38,8 +38,12 @@ EPXVariant.cpp defines global variables for your specific variant:
 * g_displayDesignGUID specifies the unique display ID for your device, so it can be identified by type by the apps that connect to it.
 * g_displayArrayPixelTopology specifies the logical pixel to physical LED mapping unique to your hardware design.
 
+
 ## Build
 Build the project by selecting Build..Build ExpressivePixels_pca10056_s140
-  
+
+## Connecting your device for debugging
+Segger Embedded Studio supports a rich environment for deployment and debugging. Microprocessor systems typically support SWD connection to the host computer using an intermediate hardware interface such as JLink. The following illustration uses the cheaply available **Segger J-Link EDU mini SWD Debugger** connected to an **AdaFruit Feather nRF52840 Express** which conveniently has a 10 pin SWD socket.
+
 ## Deploy
-coming soon...
+With the SWD hardware in-place, and device powered on, you can flash and start debugging the compiled firmware by selection Debug..Go in Segged Embedded Studio.
