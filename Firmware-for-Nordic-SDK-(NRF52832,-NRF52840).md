@@ -45,5 +45,7 @@ Build the project by selecting Build..Build ExpressivePixels_pca10056_s140
 ## Connecting your device for debugging
 Segger Embedded Studio supports a rich environment for deployment and debugging. Microprocessor systems typically support SWD connection to the host computer using an intermediate hardware interface such as JLink. The following illustration uses the cheaply available **Segger J-Link EDU mini SWD Debugger** connected to an **AdaFruit Feather nRF52840 Express** which conveniently has a 10 pin SWD socket.
 
+<img src="https://github.com/microsoft/ExpressivePixels/blob/master/images/SWDConfiguration.jpg" style="float: left" />
+
 ## Deploy
 With the SWD hardware in-place, and device powered on, you can flash and start debugging the compiled firmware by selection Debug..Go in Segged Embedded Studio.
