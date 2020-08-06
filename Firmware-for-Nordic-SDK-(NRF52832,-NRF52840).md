@@ -52,4 +52,4 @@ With the SWD hardware in-place, and device powered on, you can flash and start d
 
 ## Tips and Tricks
 ### Debugging
-When setting breakpoints and stepping through code it is necessary to turn off the Bluetooth advertising and connection logic and connect using USB. The Nordic SoftDevice (firmware for Bluetooth stack on the microprocessor itself) has built-in watchdog timers that pausing in the debugger obviously triggers. To disable the ExpressivePixels firmware from starting the Bluetooth advertising and connection path, un-comment **DISABLE_BLE_ADVERTISING** in \ExpressivePixelsPlatform\EPXPlatform_BLE.h.
+When setting breakpoints and stepping through code it is necessary to turn off the Bluetooth advertising and connection logic and connect using USB. The Nordic SoftDevice (firmware for Bluetooth stack on the microprocessor itself) has built-in watchdog timers that pausing in the debugger obviously triggers. To disable the ExpressivePixels firmware from starting the Bluetooth advertising and connection path, un-comment **DISABLE_BLE_ADVERTISING** in _\ExpressivePixelsPlatform\EPXPlatform_BLE.h_.
