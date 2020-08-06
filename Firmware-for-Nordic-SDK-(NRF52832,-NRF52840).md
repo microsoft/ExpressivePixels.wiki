@@ -29,10 +29,10 @@ Open the Expressive Pixels Nordic SDK project by going to File..Open Solution, a
 ## Setting up a Variant configuration for your specific hardware
 Your unique configuration of microprocessor board, its features, and display configuration will require a specific Variant configuration. This is set in EPXVariant.cpp and EPXVariant.h located in the project root folder.
 
-###EPXVariant.h
+### EPXVariant.h
 Create a new #define for you device type such as MYUNIQUEDEVICE, and set your specific pin assignments and capabilities relevant to your configuration. The device type you created (MYUNIQUEDEVICE) is specified by right clicking your project root in the Project Explorer Window, Options, selecting Preprocessor, and specifying the device type define under 'Preprocessor Definitions'.
 
-###EPXVariant.cpp
+### EPXVariant.cpp
 EPXVariant.cpp defines global variables for your specific variant:
 * g_szDEFAULT_BLE_NAME specifies the default bluetooth device name.
 * g_displayDesignGUID specifies the unique display ID for your device, so it can be identified by type by the apps that connect to it.
