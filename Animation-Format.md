@@ -27,3 +27,5 @@ The Palette section contains the colors used in the animation, in 3-byte, RGB fo
 
 ## Frames
 <img src="https://github.com/microsoft/ExpressivePixels/blob/master/images/Docs-AnimationFormatFrames.png" style="float: left; margin-right: 10px;" />
+
+Each frame begins with an 8-bit frameType field, marking the frame as an 'I' intra-coded frame, 'P' predicted picture frame, 'D' delay period, and 'F' fadeout period. Each frame type has its own respective format following per the diagram above. The frames format can be extended with non-colliding frameType identifiers such as that for sound triggering. 
