@@ -1,1 +1,16 @@
-Animation format details go here
+<img src="https://github.com/microsoft/ExpressivePixels/blob/master/images/EPXGitHubLockup.png" style="float: left; margin-right: 10px;" />
+
+The Expressive Pixels Animation format is a simple palletized compression codec based on Intra-frame coding optimized for minimal CPU processing and communications overhead in small embedded systems. Two kinds of frame types exist in the codec, 'I' (Intra-coded) key frames, and 'P' (Predicted picture) difference frames, the determination of which frame is used is based on the differential size of pixels between successive frames - if the encoding of differential pixels and their locations is larger than the keyframe itself, and an 'I' frame is encoded. Two further meta frame types exist, 'D' delay frames which pause the animation for a set number of milliseconds, and 'F' fade frames which initiate a fade over a set number of milliseconds. The format can also be extended to interleave additional payload types.
+
+<img src="https://github.com/microsoft/ExpressivePixels/blob/master/images/Docs-AnimationFormat.png" style="float: left; margin-right: 10px;" />
+
+## High level structure
+An animation exported by the Expressive Pixels authoring application consists of a Header describing characteristics of the animation, a Palette section containing the colors used in the animation frames, and the Frame bytes for the animation frames themselves.
+
+## Header
+| Item  | Description |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+
+
