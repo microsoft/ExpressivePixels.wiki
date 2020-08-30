@@ -6,6 +6,7 @@ The Expressive Pixels Animation format is a simple palletized compression codec 
 
 ## High level structure
 <img src="https://github.com/microsoft/ExpressivePixels/blob/master/images/Docs-AnimationFormatHigh.png" style="float: left; margin-right: 10px;" />
+
 An animation exported by the Expressive Pixels authoring application consists of a Header describing characteristics of the animation, a Palette section containing the colors used in the animation frames, and the Frame bytes for the animation frames themselves.
 
 ## Header
@@ -19,6 +20,10 @@ An animation exported by the Expressive Pixels authoring application consists of
 | cbPalette  | 16-bit integer containing the count in bytes of the palette size for colors used in the animation |
 | cbFrames  | 32-bit integer containing the count in bytes of the total bytes used for animation frames in the animation |
 
-## Header
+## Palette
 <img src="https://github.com/microsoft/ExpressivePixels/blob/master/images/Docs-AnimationFormatPalette.png" style="float: left; margin-right: 10px;" />
 
+The Palette section contains the colors used in the animation, in 3-byte, RGB format
+
+## Frames
+<img src="https://github.com/microsoft/ExpressivePixels/blob/master/images/Docs-AnimationFormatFrames.png" style="float: left; margin-right: 10px;" />
