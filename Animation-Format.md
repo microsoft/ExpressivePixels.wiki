@@ -10,7 +10,10 @@ An animation exported by the Expressive Pixels authoring application consists of
 ## Header
 | Item  | Description |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| frameCount  | 16-bit integer containing the frame count in the animation  |
+| loopCount  | 8-bit integer containing the number of times the animation loops before completion |
+| frameRate  | 8-bit integer containing the number of frames per second the frames are rendered at |
+| cbPalette  | 16-bit integer containing the count in bytes of the palette size for colors used in the animation |
+| cbFrames  | 32-bit integer containing the count in bytes of the total bytes used for animation frames in the animation |
 
 
