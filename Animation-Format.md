@@ -10,6 +10,7 @@ An animation exported by the Expressive Pixels authoring application consists of
 
 ## Header
 <img src="https://github.com/microsoft/ExpressivePixels/blob/master/images/Docs-AnimationFormatHeader.png" style="float: left; margin-right: 10px;" />
+
 | Item  | Description |
 | ------------- | ------------- |
 | frameCount  | 16-bit integer containing the frame count in the animation  |
@@ -19,5 +20,5 @@ An animation exported by the Expressive Pixels authoring application consists of
 | cbFrames  | 32-bit integer containing the count in bytes of the total bytes used for animation frames in the animation |
 
 ## Header
-<img src="https://github.com/microsoft/ExpressivePixels/blob/master/images/Docs-AnimationFormatHeader.png" style="float: left; margin-right: 10px;" />
+<img src="https://github.com/microsoft/ExpressivePixels/blob/master/images/Docs-AnimationFormatPalette.png" style="float: left; margin-right: 10px;" />
 
