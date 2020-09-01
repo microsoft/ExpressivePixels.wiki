@@ -12,6 +12,14 @@ The Expressive Pixels firmware has been designed so that it can be easily transp
 | Minimal | The Minimal implementation contains just the necessary classes to render animations using the binary format that is exported from the Expressive Pixels authoring app.  |
 | ExpressivePixelsPlatform  | This layer contains the platform specific implementation of functionality for subsystems the Core layer is built upon, such as storage, Bluetooth, USB, and other hardware interfacing. |
 
+# Configuring local project
+
+These are the steps to compile the Expressive Pixels application for Arduino
+
+## 1. Copy the ExpressivePixelsCore folder to your \Documents\Arduino\libraries folder
+## 2. Copy your appropriate platform folder (eg: Platform_CircuitPlaygroundBluefruit) to your \Documents\Arduino\libraries folder
+## 3. Open or Copy an existing Arduino project as a basis for your hardware implementation, such as Device_Arduino_VSCode_AdafruitCPXBluefruit.
+## 4. Modify GPIO pin assignments based on your hardware configuration.
 
 
 ## Creating a new Platform implementation
