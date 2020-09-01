@@ -12,6 +12,6 @@ Each Expressive Pixels frame starts with a framing header describing how the app
 | frameType  | 8-bit integer denoting whether a COBS packet is the first header (EPX_FRAMETYPE_HEADERPLUSDATA), or subsequent packet (EPX_FRAMETYPE_DATA) |
 | format| 8-bit integer containing the format of data in the COBS packet, binary data, JSON data, or binary ACK |
 | length| 16-bit integer containing the byte length of the application frame data  |
-| flags| 8-bit integer containing transport configuration information, such as if the protocol is rate controlled |
+| flags| 8-bit integer containing transport configuration information, such as if the protocol is flow rate controlled |
 
  
