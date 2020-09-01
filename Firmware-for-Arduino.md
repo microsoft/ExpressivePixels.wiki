@@ -14,12 +14,14 @@ The Expressive Pixels firmware has been designed so that it can be easily transp
 
 # Configuring local project
 
-These are the steps to compile the Expressive Pixels application for Arduino
+These are the steps to compile the Expressive Pixels application for Arduino. For ease of authoring, deployment and debugging our examples are standardized around using Visual Studio Code and the Arduino extension, visit our [VSCode Wiki page](https://github.com/microsoft/ExpressivePixels/wiki/Visual-Studio-Code-integration-for-Arduino) for more information.
 
-## 1. Copy the ExpressivePixelsCore folder to your \Documents\Arduino\libraries folder
-## 2. Copy your appropriate platform folder (eg: Platform_CircuitPlaygroundBluefruit) to your \Documents\Arduino\libraries folder
-## 3. Open or Copy an existing Arduino project as a basis for your hardware implementation, such as Device_Arduino_VSCode_AdafruitCPXBluefruit.
-## 4. Modify GPIO pin assignments based on your hardware configuration.
+1. Copy the ExpressivePixelsCore folder to your \Documents\Arduino\libraries folder
+2. Copy your appropriate platform folder (eg: Platform_CircuitPlaygroundBluefruit) to your \Documents\Arduino\libraries folder
+3. Open or Copy an existing Arduino project as a basis for your hardware implementation, such as Device_Arduino_VSCode_AdafruitCPXBluefruit.
+4. Modify GPIO pin assignments based on your hardware configuration.
+
+# Creating a new Platform implementation
+If you'd like to get the Expressive Pixels firmware running on for new microprocessor/toolchain a new Expressive Pixels Platform folder will need to be created and modified. Each of the respective files in this folder will need to be modified accordingly using the platform specific libraries and conventions.
 
 
-## Creating a new Platform implementation
