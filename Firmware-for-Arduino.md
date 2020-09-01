@@ -13,3 +13,5 @@ The Expressive Pixels firmware has been designed so that it can be easily transp
 | ExpressivePixelsPlatform  | This layer contains the platform specific implementation of functionality for subsystems the Core layer is built upon, such as storage, Bluetooth, USB, and other hardware interfacing. |
 
 
+
+## Creating a new Platform implementation
