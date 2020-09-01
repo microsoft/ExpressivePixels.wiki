@@ -2,8 +2,9 @@
 
 The Expressive Pixels firmware has been designed so that it can be easily transposed to different microprocessor and toolchain platforms. 
 
+<p align="center">
 <img src="https://github.com/microsoft/ExpressivePixels/blob/master/images/ArduinoLayers.png" height="300" style="float: left; margin-right: 10px;" />
-
+</p>
 
 | Layer | Description |
 | ------------- | ------------- |
