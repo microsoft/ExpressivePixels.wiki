@@ -11,8 +11,6 @@ After creating you new MakeCode project, add the Expressive Pixels Extension by 
 <img src="https://github.com/microsoft/ExpressivePixels/blob/master/images/Docs-MakeCode-Extension.png" style="float: left;" />
 <img src="https://github.com/microsoft/ExpressivePixels/blob/master/images/Docs-MakeCode-ExtensionURL.png" style="float: left;"  width="300"/>
 
-https://github.com/microsoft/ExpressivePixels/tree/master/MakeCode
-
 ## Add Startup Blocks
 
 Select the Expressive Pixels section in the block picker
