@@ -6,7 +6,7 @@ Expressive Pixels provides support for MakeCode, enabling animations to be rende
 
 ## Add the Extension
 
-After creating you new MakeCode project, add the Expressive Pixels Extension by clicking on the Extensions button in the block picker, followed by entering the URL path to the [Expressive Pixels GitHub location](https://github.com/microsoft/ExpressivePixelsMakeCode).
+After creating you new MakeCode project, add the Expressive Pixels Extension by clicking on the Extensions button in the block picker, followed by entering the URL path to the [Expressive Pixels MakeCode GitHub location](https://github.com/microsoft/ExpressivePixelsMakeCode).
 
 <img src="https://github.com/microsoft/ExpressivePixels/blob/master/images/Docs-MakeCode-Extension.png" style="float: left;" />
 <img src="https://github.com/microsoft/ExpressivePixels/blob/master/images/Docs-MakeCode-ExtensionURL.png" style="float: left;"  width="300"/>
