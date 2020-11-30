@@ -23,6 +23,7 @@ You quickly upload the latest Expressive Pixels firmware image for the Matrix Po
 
 * Install the latest [Expressive Pixels Arduino Core Library](https://github.com/microsoft/ExpressivePixels/blob/master/Firmware/Arduino/ExpressivePixelsArduinoCoreLibrary.zip)
 * Install the latest [Expressive Pixels Arduino Platform Library](https://github.com/microsoft/ExpressivePixels/blob/master/Firmware/Arduino/ExpressivePixelsArduinoPlatformLibrary.zip)
+* Install the latest [LittleFS Library](https://github.com/littlefs-project/littlefs)
 * Install the latest [Adafruit SPI Flash Library](https://github.com/adafruit/Adafruit_SPIFlash)
 * Install the latest [Adafruit SDFat Library](https://github.com/adafruit/SdFat)
 * Install the latest [Adafruit Bus IO Library](https://github.com/adafruit/Adafruit_BusIO)
