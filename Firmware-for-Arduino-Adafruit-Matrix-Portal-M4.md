@@ -32,7 +32,7 @@ Some of the features supported:
 * Build!!
 * Upload!!
 
-## Create UF2 image from Arduino IDE
+## _(Optional) Create UF2 image from Arduino IDE_
 To easily flash your device(s) over USB you can create a UF2 file instead of uploading a compiled image from the Arduino IDE
 
 * In the Arduino IDE, select the **Sketch..Export Compiled Binary** menu item, this will compile a BIN file in your sketch folder
