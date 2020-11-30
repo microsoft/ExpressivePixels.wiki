@@ -35,7 +35,7 @@ Some of the features supported:
 # How to use the Matrix Portal M4 with the Expressive Pixels application
 
 ## Connecting to the device
-With the Matrix Portal M4 plugged into USB, open up the Expressive Pixels application and open the Devices panel, hover over the Matrix Portal M4 device on COMX, and click the Connect button.
+With the Matrix Portal M4 plugged into USB, open up the Expressive Pixels application and open the Devices panel, hover over the Matrix Portal M4 device on COMx, and click the Connect button.
 
 <img src="https://github.com/microsoft/ExpressivePixels/blob/master/images/Docs-MatrixPortalConnect.png" style="float: left" />
 
