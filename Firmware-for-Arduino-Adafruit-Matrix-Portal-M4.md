@@ -9,7 +9,7 @@ Some of the features supported:
 * Auto-play of stored animations upon boot
 * Animation triggering from GPIO pins A1, A2, A3, A4
 
-## How to build the firmware using the Arduino IDE
+# How to build the firmware using the Arduino IDE
 
 * Install the latest Arduino IDE
 * Ensure you have the Adafruit Matrix Portal M4 (SAMD51) board selected (you will need to ensure you add this board)
@@ -32,19 +32,19 @@ Some of the features supported:
 * Build!!
 * Upload!!
 
-## How to use the Matrix Portal M4 with the Expressive Pixels application
+# How to use the Matrix Portal M4 with the Expressive Pixels application
 
-# Connecting to the device
+## Connecting to the device
 With the Matrix Portal M4 plugged into USB, open up the Expressive Pixels application and open the Devices panel, hover over the Matrix Portal M4 device on COMX, and click the Connect button.
 
 <img src="https://github.com/microsoft/ExpressivePixels/blob/master/images/Docs-MatrixPortalConnect.png" style="float: left" />
 
 Once the device is connected, from within the app you can hover over the animations displayed in My Animations or the Community Gallery and the animations will play on the Matrix Portal display.
 
-# Storing animations on the device
+## Storing animations on the device
 When connected, animations can be stored on the device by selecting the ellipsis button for the animation you wish to store, then select **Store to device**. The stored animations can be viewed and played in the **Animations stored on device** view. 
 
-# Triggering animations
+## Triggering animations
 Animations can be externally triggered via one of the 4 GPIO inputs available on the Matrix Portal M4 board. Trigger associations can be made through the **Developer Console** view.
 
 To make an association:
@@ -55,7 +55,7 @@ To make an association:
 
 * When the GPIO pin is connected to Ground the animation will display on the device.
 
-# Bluetooth activation
+## Bluetooth activation
 Bluetooth activation will be enabled on Arduino shortly
 
 
