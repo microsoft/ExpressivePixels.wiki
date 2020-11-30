@@ -13,7 +13,7 @@ Some of the features supported:
 You quickly upload the latest Expressive Pixels firmware image for the Matrix Portal M4 device:
 
 * Put the device into UF2 Bootloader mode by double clicking the device's **Reset** button, a Windows File Explorer window will appear.
-* Download the [Expressive Pixels for Matrix Portal M4 firmware](https://github.com/microsoft/ExpressivePixels/raw/master/Firmware/Arduino/Examples/ExpressivePixelsFull/ExpressivePixels-Arduino-MatrixPortalM4.uf2), and drag it to the Windows File Explorer window.
+* Download the [Expressive Pixels for Matrix Portal M4 firmware](https://github.com/microsoft/ExpressivePixels/raw/master/Firmware/Arduino/Examples/ExpressivePixelsFull/ExpressivePixels-Arduino-MatrixPortalM4-64x32.uf2), and drag it to the Windows File Explorer window.
 * You can now connect to the device using the Expressive Pixels application per section below.
 
 # How to build the firmware using the Arduino IDE
