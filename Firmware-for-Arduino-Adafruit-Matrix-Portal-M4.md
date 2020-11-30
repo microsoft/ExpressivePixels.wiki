@@ -24,9 +24,9 @@ Some of the features supported:
 * Install the latest [Adafruit DotStar Library](https://github.com/adafruit/Adafruit_DotStar)
 * Install the latest [Adafruit Neopixel library](https://github.com/adafruit/Adafruit_NeoPixel)
 
-* Within the Arduino IDE open the ExpressivePixelsFull.ino project
+* Within the Arduino IDE open the [ExpressivePixelsFull.ino](https://github.com/microsoft/ExpressivePixels/blob/master/Firmware/Arduino/Examples/ExpressivePixelsFull/ExpressivePixelsFull.ino) project
 * Ensure TinyUSB is selected as the USB Stack
-<img src="https://github.com/microsoft/ExpressivePixels/blob/master/images/ArduinoTinyUSB.jpg" style="float: left" />
+<img src="https://github.com/microsoft/ExpressivePixels/blob/master/images/ArduinoTinyUSB.png" style="float: left" />
 * Build!!
 * Upload!!
 
