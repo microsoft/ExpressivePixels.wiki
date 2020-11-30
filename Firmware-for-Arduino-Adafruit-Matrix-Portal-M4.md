@@ -27,7 +27,7 @@ Some of the features supported:
 * Within the Arduino IDE open the [ExpressivePixelsFull.ino](https://github.com/microsoft/ExpressivePixels/blob/master/Firmware/Arduino/Examples/ExpressivePixelsFull/ExpressivePixelsFull.ino) project
 * The example application currently supports a 64x32 matrix display, to add new resolution open up CONFIG.H and add a new DISPLAY_ definition, copying references to DISPLAY_MATRIX64x32 in both CONFIG.H and EXPRESSIVEPIXELSFULL.INO
 * Ensure TinyUSB is selected as the USB Stack
-<img src="https://github.com/microsoft/ExpressivePixels/blob/master/images/ArduinoTinyUSB.png" style="float: left" />
+    <img src="https://github.com/microsoft/ExpressivePixels/blob/master/images/ArduinoTinyUSB.png" style="float: left" />
 
 * Build!!
 * Upload!!
