@@ -25,12 +25,38 @@ Some of the features supported:
 * Install the latest [Adafruit Neopixel library](https://github.com/adafruit/Adafruit_NeoPixel)
 
 * Within the Arduino IDE open the [ExpressivePixelsFull.ino](https://github.com/microsoft/ExpressivePixels/blob/master/Firmware/Arduino/Examples/ExpressivePixelsFull/ExpressivePixelsFull.ino) project
+* The example application currently supports a 64x32 matrix display, to add new resolution open up CONFIG.H and add a new DISPLAY_ definition, copying references to DISPLAY_MATRIX64x32 in both CONFIG.H and EXPRESSIVEPIXELSFULL.INO
 * Ensure TinyUSB is selected as the USB Stack
 <img src="https://github.com/microsoft/ExpressivePixels/blob/master/images/ArduinoTinyUSB.png" style="float: left" />
+
 * Build!!
 * Upload!!
 
 ## How to use the Matrix Portal M4 with the Expressive Pixels application
+
+# Connecting to the device
+With the Matrix Portal M4 plugged into USB, open up the Expressive Pixels application and open the Devices panel, hover over the Matrix Portal M4 device on COMX, and click the Connect button.
+
+<img src="https://github.com/microsoft/ExpressivePixels/blob/master/images/Docs-MatrixPortalConnect.png" style="float: left" />
+
+Once the device is connected, from within the app you can hover over the animations displayed in My Animations or the Community Gallery and the animations will play on the Matrix Portal display.
+
+# Storing animations on the device
+When connected, animations can be stored on the device by selecting the ellipsis button for the animation you wish to store, then select **Store to device**. The stored animations can be viewed and played in the **Animations stored on device** view. 
+
+# Triggering animations
+Animations can be externally triggered via one of the 4 GPIO inputs available on the Matrix Portal M4 board. Trigger associations can be made through the **Developer Console** view.
+
+To make an association:
+* Open the **Developer Console** view
+* Type ? into the text entry bar at the bottom of the view, which will display the available console options
+* To make a trigger association used the **SWITCHACTIVATION ADD** command, followed by the GPIO pin and the animation name
+<img src="https://github.com/microsoft/ExpressivePixels/blob/master/images/Docs-MatrixPortalActivation.png" style="float: left" />
+
+* When the GPIO pin is connected to Ground the animation will display on the device.
+
+# Bluetooth activation
+Bluetooth activation will be enabled on Arduino shortly
 
 
 
