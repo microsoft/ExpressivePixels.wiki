@@ -47,7 +47,7 @@ To easily flash your device(s) over USB you can create a UF2 file instead of upl
 * Ensure you have Python installed on your system, and copy [uf2conv.py](https://github.com/microsoft/ExpressivePixels/blob/master/Firmware/uf2conv.py) into your system path
 * Run the following command which will produce a UF2 file that you can use with the UF2 bootloader on the device
 
-  _uf2conv.py -c -b 0x4000 -o ExpressivePixels-Arduino-MatrixPortalM4.uf2 ExpressivePixels.ino.matrixportal_m4_
+  _uf2conv.py -c -b 0x4000 -o ExpressivePixels-Arduino-MatrixPortalM4.uf2 ExpressivePixels.ino.matrixportal_m4.bin_
 
 
 
